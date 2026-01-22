@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for timur 9c</title>
+    <style>
+      :root{ --bg:#0f172a; --accent:#60a5fa; --text:#e6eef8 }
+      *{box-sizing:border-box}
+      html,body{height:100%}
+      body{
+        margin:0;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        background:linear-gradient(135deg,var(--bg),#071028);
+        font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        color:var(--text);
+      }
+      .card{
+        background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+        border:1px solid rgba(255,255,255,0.04);
+        padding:40px 48px;
+        border-radius:14px;
+        box-shadow:0 10px 30px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+        text-align:center;
+      }
+      .title{
+        font-size:36px;
+        font-weight:700;
+        margin:0 0 8px 0;
+        color:var(--text);
+      }
+      .subtitle{
+        margin:0;
+        color:var(--accent);
+        font-weight:600;
+        font-size:18px;
+      }
+      @media (max-width:420px){
+        .card{padding:24px}
+        .title{font-size:26px}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1 class="title">for timur 9c</h1>
+      <p class="subtitle">Made with HTML & CSS</p>
+    </div>
+  </body>
+</html>
